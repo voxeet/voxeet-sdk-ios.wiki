@@ -20,6 +20,7 @@ How-to
   - Realtime stats
   - Beyond the Android implementation
   - Stream ciphering
+  - [Push Notifications](https://github.com/voxeet/voxeet-ios-sdk/wiki/Push-Notifications)
 - Advanced Toolkit
   - Enable conference overlay
   - Add Video component
