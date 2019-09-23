@@ -61,23 +61,20 @@ Unzip and drag and drop frameworks into your project, select 'Copy items if need
 
 The SDK as 2 main initialization mode. We will focus on the fastest one but an other article will guide into our OAuth feature.
 
-To finish the SDK initialization, you simply need to use the static `initialize` method available in the `VoxeetSdk` class.
+To finish the SDK initialization, you simply need to use the `initialize` singleton method available in the `VoxeetSDK` class.
 
+```swift
+VoxeetSDK.shared.initialize(consumerKey: "YOUR_CONSUMER_KEY", consumerSecret: "YOUR_CONSUMER_SECRET")
 ```
-VoxeetSdk.initialize(SampleApplication.this,
-  YOUR_CONSUMER_KEY,
-  YOUR_CONSUMER_SECRET);
-```
-But we strongly advise developers to use our OAuth feature. The VoxeetSdk can then be initialized using
 
-```
-VoxeetSdk.initialize(anAlreadyAvailableAccessToken, new RefreshTokenCallback() {
-  public void onRequired(TokenCallback callback) {
-    ...async retrieving logic
-    callback.ok(aNewAccessToken);
-    //or callback.error(throwable);
-  }
-});
+But we strongly advise developers to use our OAuth feature. The VoxeetSDK can then be initialized using:
+
+```swift
+VoxeetSDK.shared.initialize(accessToken: "YOUR_TOKEN", refreshTokenClosure: { closure in
+    yourRefreshTokenMethod() { token in
+        closure(token)
+    }
+})
 ```
 
 And that's it, from this point, any SDK methods will be available and ready to go.
