@@ -2,8 +2,8 @@ How-to
 
 - Home
 
-  - [Standard initialization]()
-  - [Authenticating users]()
+  - [Standard initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/Standard-initialization)
+  - [Authenticating users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Authenticating-users)
   - [Disconnecting users]()
 
 - Manage Conferencing
