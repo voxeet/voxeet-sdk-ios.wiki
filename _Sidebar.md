@@ -8,7 +8,7 @@ How-to
 
 - Manage Conferencing
 
-  - [Lifecycle]()
+  - [Lifecycle](https://github.com/voxeet/voxeet-ios-sdk/wiki/Lifecycle)
   - [Create a conference]()
   - [Join a conference]()
   - [Leave a conference]()
