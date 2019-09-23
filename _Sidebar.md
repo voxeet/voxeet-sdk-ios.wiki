@@ -1,19 +1,28 @@
 How-to
 
 - Home
-  - Standard initialization
-  - Init with OAuth
-- Manage Users
-  - Creating users
-  - Authenticating users
-  - Disconnecting users
+
+  - [Standard initialization]()
+  - [Authenticating users]()
+  - [Disconnecting users]()
+
 - Manage Conferencing
-  - Create a conference
-  - Join a conference
-  - Leaving a conference
-  - Subscribe for a given conference
-  - Inviting users
+
+  - [Lifecycle]()
+  - [Create a conference]()
+  - [Join a conference]()
+  - [Leave a conference]()
+
+- Advanced Conference
+
+  - [Record & Replay a conference]()
+  - [Listen/Broadcast a conference]()
+  - [Invite users]()
+  - [Camera Management]()
+  - [Realtime stats]()
+
 - Advanced Guides
+
   - Audio/Video management
   - Record conferences
   - Manage push notification
@@ -21,7 +30,10 @@ How-to
   - Beyond the Android implementation
   - Stream ciphering
   - [Push Notifications](https://github.com/voxeet/voxeet-ios-sdk/wiki/Push-Notifications)
-- Advanced Toolkit
-  - Enable conference overlay
-  - Add Video component
+
+- Advanced UX
+
+  - [Enable conference overlay]()
+  - [Overlay configuration]()
+  - [Add Video component]()
   - Views and Component helpers
