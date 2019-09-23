@@ -4,7 +4,7 @@ How-to
 
   - [Standard initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/Standard-initialization)
   - [Authenticating users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Authenticating-users)
-  - [Disconnecting users]()
+  - [Disconnecting users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Disconnecting-users)
 
 - Manage Conferencing
 
