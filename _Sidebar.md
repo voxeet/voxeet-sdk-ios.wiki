@@ -16,7 +16,7 @@ How-to
 - Advanced Conference
 
   - [Record & Replay a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Record-&-Replay-a-conference)
-  - [Invite users]()
+  - [Invite users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
   - [Camera Management]()
   - [Realtime stats]()
 
