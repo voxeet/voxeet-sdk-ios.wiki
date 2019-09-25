@@ -87,4 +87,4 @@ We have articles that will cover every feature you need :
   - adding push notification to manage incoming calls
   - record conferences
   - utility methods to set default features
-  - using the UI and UX toolkit
+  - using the UI and UX kit
