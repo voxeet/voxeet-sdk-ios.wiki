@@ -1,7 +1,5 @@
 The VoxeetUXKit is the standard SDK extension which helps you integrate out of the box feature to enhance your UX without any UI burden.
 
-![CallKit](http://cdn.voxeet.com/images/IncomingCallKit.png "CallKit") ![Conference maximized](http://cdn.voxeet.com/images/OutgoingCall.png "Conference maximized") ![Conference minimized](http://cdn.voxeet.com/images/CallMinimize.png "Conference minimized")
-
 ### Adding the SDK into your app
 
 #### Carthage
