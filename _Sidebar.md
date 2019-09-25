@@ -24,8 +24,5 @@ How-to
   - [Manage push notification](https://github.com/voxeet/voxeet-ios-sdk/wiki/Manage-push-notification)
 
 - Advanced UX
-
-  - [Enable conference overlay]()
-  - [Overlay configuration]()
-  - [Add Video component]()
-  - Views and Component helpers
+  - [UXKit Initialization](https://github.com/voxeet/android-sdk/wiki/UXKit-Initialization)
+  - [Overlay configuration](https://github.com/voxeet/android-sdk/wiki/Overlay-configuration)
