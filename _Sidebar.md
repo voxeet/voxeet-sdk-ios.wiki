@@ -19,15 +19,9 @@ How-to
   - [Invite users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
   - [Realtime stats](https://github.com/voxeet/voxeet-ios-sdk/wiki/Realtime-stats)
 
-- Advanced Guides
+- Advanced iOS
 
-  - Audio/Video management
-  - Record conferences
-  - Manage push notification
-  - Realtime stats
-  - Beyond the Android implementation
-  - Stream ciphering
-  - [Push Notifications](https://github.com/voxeet/voxeet-ios-sdk/wiki/Push-Notifications)
+  - [Manage push notification](https://github.com/voxeet/voxeet-ios-sdk/wiki/Manage-push-notification)
 
 - Advanced UX
 
