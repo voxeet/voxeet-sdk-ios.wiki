@@ -10,7 +10,7 @@ How-to
 
   - [Lifecycle](https://github.com/voxeet/voxeet-ios-sdk/wiki/Lifecycle)
   - [Create a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Create-a-conference)
-  - [Join a conference]()
+  - [Join a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Join-a-conference)
   - [Leave a conference]()
 
 - Advanced Conference
