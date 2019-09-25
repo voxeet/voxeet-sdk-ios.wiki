@@ -9,6 +9,8 @@ _Note that a conference must be created before joining it. You can propagate to 
 To join a conference, you must use the standard `join` method available in the `ConferenceService` of the SDK:
 
   - `conferenceID` **String** - Conference identifier retrieved from `create` success response.
+  - `success` **((_ json: [String: Any]?) -> Void)?** - A block object to be executed when the server connection sequence ends. This block has no return value and takes a `[String: Any]` argument that corresponds to a JSON dictionary object.
+  - `fail` **((_ error: NSError) -> Void)?** - A block object to be executed when the server connection sequence ends. This block has no return value and takes a single `NSError` argument that indicates whether the connection to the server succeeded.
 
 
 ## Usage
