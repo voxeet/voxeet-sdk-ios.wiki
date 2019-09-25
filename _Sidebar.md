@@ -24,5 +24,5 @@ How-to
   - [Manage push notification](https://github.com/voxeet/voxeet-ios-sdk/wiki/Manage-push-notification)
 
 - Advanced UX
-  - [UXKit Initialization](https://github.com/voxeet/android-sdk/wiki/UXKit-Initialization)
-  - [Overlay configuration](https://github.com/voxeet/android-sdk/wiki/Overlay-configuration)
+  - [UXKit Initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/UXKit-Initialization)
+  - [Overlay configuration](https://github.com/voxeet/voxeet-ios-sdk/wiki/Overlay-configuration)
