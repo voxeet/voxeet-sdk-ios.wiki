@@ -17,7 +17,7 @@ How-to
 
   - [Record & Replay a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Record-&-Replay-a-conference)
   - [Invite users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
-  - [Realtime stats]()
+  - [Realtime stats](https://github.com/voxeet/voxeet-ios-sdk/wiki/Realtime-stats)
 
 - Advanced Guides
 
