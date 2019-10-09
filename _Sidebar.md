@@ -1,28 +1,31 @@
-How-to
+## Tutorials SDK
 
-- Home
+- Initialization
 
   - [Standard initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/Standard-initialization)
-  - [Authenticating users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Authenticating-users)
-  - [Disconnecting users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Disconnecting-users)
 
-- Manage Conferencing
+- Managing Conference
 
   - [Lifecycle](https://github.com/voxeet/voxeet-ios-sdk/wiki/Lifecycle)
   - [Create a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Create-a-conference)
   - [Join a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Join-a-conference)
   - [Leave a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Leave-a-conference)
 
-- Advanced Conference
+- Sharing
 
-  - [Record & Replay a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Record-&-Replay-a-conference)
-  - [Invite users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
+  - [File Presentation]()
+  - [Video Presentation]()
+  - [Screen share]()
+
+- Advanced
+
+  - [Replay / Record a conference](https://github.com/voxeet/voxeet-ios-sdk/wiki/Record-&-Replay-a-conference)
+  - [Inviting users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
   - [Realtime stats](https://github.com/voxeet/voxeet-ios-sdk/wiki/Realtime-stats)
-
-- Advanced iOS
-
   - [Manage push notification](https://github.com/voxeet/voxeet-ios-sdk/wiki/Manage-push-notification)
+  
+## Tutorials UXKit
 
-- Advanced UX
-  - [UXKit Initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/UXKit-Initialization)
+- UX
+  - [UXKit initialization](https://github.com/voxeet/voxeet-ios-sdk/wiki/UXKit-Initialization)
   - [Overlay configuration](https://github.com/voxeet/voxeet-ios-sdk/wiki/Overlay-configuration)
