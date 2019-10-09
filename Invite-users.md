@@ -15,8 +15,3 @@ When the conference is created or joined, users can be invited (until the confer
 VoxeetSDK.shared.conference.invite(conferenceID: "some-conference-id", externalIDs: ["userID", ...], completion: { error in
 })
 ```
-
-
-## Next
-
-When callback is called, the request has been made. Note that the current logged in user does not need to be hi·er·self in the conference, the only mandatory call must be done through the `create` method which will give a valid `conferenceID`.
