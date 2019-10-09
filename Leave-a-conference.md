@@ -14,8 +14,3 @@ To leave a conference, you can use the standard `leave` method available in the 
 ```swift
 VoxeetSDK.shared.conference.leave { error in }
 ```
-
-
-## Next
-
-When the callback is called, the user is always disconnected from the call.
