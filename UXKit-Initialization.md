@@ -1,8 +1,10 @@
 The VoxeetUXKit is the standard SDK extension which helps you integrate out of the box feature to enhance your UX without any UI burden.
 
-### Adding the SDK into your app
 
-#### Carthage
+## Adding the SDK into your app
+
+
+### Carthage
 
 [Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
 
@@ -46,7 +48,8 @@ At the end 'Embedded Binaries' and 'Linked Frameworks and Libraries' sections sh
 *(WebRTC.framework missing on this screenshot)*
 
 
-### Initializing the SDK into the app
+## Initializing the SDK into the app
+
 
 The UXKit should be instantiated right after your `VoxeetSDK.share.initialize()` call.
 
