@@ -16,13 +16,13 @@ To join a conference, you must use the standard `join` method available in the `
 ## Usage
 
 ```swift
-let conferenceID = "some-id-obtained-from-voxeet"
-VoxeetSDK.shared.conference.join(conferenceID: conferenceID, success: { json in
+VoxeetSDK.shared.conference.create(success: { json in
+    guard let conferenceID = json?["conferenceId"] as? String else { return }
+    
+    VoxeetSDK.shared.conference.join(conferenceID: conferenceID, success: { json in
+    }, fail: { error in
+    })
+    
 }, fail: { error in
 })
 ```
-
-
-## Next
-
-When the success callback is called, the user is in the conference and will have soon information of the other users and be connected with them.
