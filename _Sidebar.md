@@ -23,6 +23,7 @@
   - [Inviting users](https://github.com/voxeet/voxeet-ios-sdk/wiki/Invite-users)
   - [Realtime stats](https://github.com/voxeet/voxeet-ios-sdk/wiki/Realtime-stats)
   - [Manage push notification](https://github.com/voxeet/voxeet-ios-sdk/wiki/Manage-push-notification)
+  - [OAuth]()
   
 ## Tutorials UXKit
 
