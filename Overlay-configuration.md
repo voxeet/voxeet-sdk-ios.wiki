@@ -1,6 +1,8 @@
 The SDK provides a full range of possible Configuration items for the Overlay when it's displayed to the user.
 
-# Overview
+
+## Overview
+
 
 The Configurations are available through the following classes : 
 - configuration _holds every instances of the following classes to make them directly usable_
@@ -10,7 +12,8 @@ The Configurations are available through the following classes :
 - actionBar _holds every related field->value to customize the ActionBar in the Overlay_
 
 
-# Access
+## Access
+
 
 Each of the various configurations available in the UXKit have an accessible `configuration` field describing and holding every modification the developers can do.
 
@@ -26,7 +29,8 @@ let actionbar = configuration?.actionBar
 ```
 
 
-# Overlay customisation
+## Overlay customisation
+
 
 The various parameters can be changed by developers:
 - backgroundMaximizedColor
@@ -43,7 +47,8 @@ overlay?.displayAction = false
 ```
 
 
-# Users customisation
+## Users customisation
+
 
 The various parameters can be changed by developers:
 - speakingUserColor
@@ -60,7 +65,8 @@ users?.displayLeftUsers = false
 ```
 
 
-# Speaker customisation
+## Speaker customisation
+
 
 The various parameters can be changed by developers: 
 - speakingUserColor
@@ -73,14 +79,15 @@ speaker?.speakingUserColor = .green
 ```
 
 
-# ActionBar customisation
+## ActionBar customisation
+
 
 The ActionBar can be edit to: 
 - display buttons
 - override buttons images
 
 
-## Modify the buttons visibility
+### Modify the buttons visibility
 
 The following fields can be set:
 
@@ -91,7 +98,7 @@ The following fields can be set:
 - displayLeave **boolean* display the hangup button _default true_
 
 
-## Modify the buttons images
+### Modify the buttons images
 
 - overrideMuteOn **UIImage**
 - overrideMuteOff **UIImage**
