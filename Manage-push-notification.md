@@ -116,7 +116,7 @@ As an example of this post on Stack Overflow, you can try to warn Apple that the
 
 If it still doesn't work try to directly contact Apple to finally unlock your validation or remove China mainland and Hong Kong from AppStoreConnect > Pricing and Availability.
 
-## Standard notifications
+## Standard notifications _(deprecated on iOS 13)_
 
 <p align="center">
 <img src="https://cdn.voxeet.com/documentation/howto/ios/how-to-push-notifications-standard.png" alt="Standard notification" title="Standard notification" height="400"/>
